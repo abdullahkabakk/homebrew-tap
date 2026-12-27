@@ -15,6 +15,6 @@ class Disksift < Formula
 
   test do
     assert_match "disksift", shell_output("#{bin}/disksift --version")
-    assert_match "Toplam ölçülen alan", shell_output("#{bin}/disksift scan #{testpath}")
+    assert_match(/Total measured space|Toplam ölçülen alan/, shell_output("#{bin}/disksift scan #{testpath}"))
   end
 end
